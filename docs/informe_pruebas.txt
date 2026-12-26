@@ -1,0 +1,124 @@
+Ejecutado el 26-12-2026 en Linux, g++ 13, Xeon 2,3 GHz, un hilo (no es Windows ni el plugin).
+== Curvas, Threshold, Ratio ==
+[OK ] GR estatica FF Clean Hard                      medido 6.01 dB, teorico 6.00
+[OK ] GR estatica FF Clean Hard                      medido 9.02 dB, teorico 9.00
+[OK ] GR estatica FF Clean Hard                      medido 10.82 dB, teorico 10.80
+[OK ] GR estatica FF Clean Hard                      medido 11.42 dB, teorico 11.40
+[OK ] Ratio 1:1 sin reduccion                        GR 0.0000 dB
+[OK ] Threshold                                      medido 18.02 dB, teorico 18.00
+[OK ] Threshold                                      medido 3.02 dB, teorico 3.00
+[OK ] Curva Clean Hard (en umbral / +12 dB)          0.03 / 9.02 dB
+[OK ] Curva Clean Medium (en umbral / +12 dB)        0.57 / 9.02 dB
+[OK ] Curva Clean Soft (en umbral / +12 dB)          1.13 / 9.02 dB
+[OK ] Curva Vintage Hard (en umbral / +12 dB)        0.02 / 8.32 dB
+[OK ] Curva Vintage Medium (en umbral / +12 dB)      0.39 / 8.32 dB
+[OK ] Curva Vintage Soft (en umbral / +12 dB)        0.81 / 8.32 dB
+[OK ] Curva Punch Hard (en umbral / +12 dB)          0.00 / 7.73 dB
+[OK ] Curva Punch Medium (en umbral / +12 dB)        0.16 / 7.73 dB
+[OK ] Curva Punch Soft (en umbral / +12 dB)          0.49 / 7.73 dB
+[OK ] Curva Limiting Hard (en umbral / +12 dB)       0.03 / 10.04 dB
+[OK ] Curva Limiting Medium (en umbral / +12 dB)     0.58 / 10.04 dB
+[OK ] Curva Limiting Soft (en umbral / +12 dB)       1.16 / 10.04 dB
+== Topologias y tiempos ==
+[OK ] FB coincide con FF sobre el knee               FF 9.02 dB, FB 9.01 dB
+[OK ] FB estable a 20:1 y ataque 0,1 ms              GR 11.43 dB, pico 0.134
+[OK ] Ataque FF (63 %)                               medido 12.94 ms, perilla 10.0 ms
+[OK ] Release FF (63 %)                              medido 317.8 ms, perilla 200 ms
+[OK ] Ataque FF (63 %)                               medido 47.71 ms, perilla 50.0 ms
+[OK ] Release FF (63 %)                              medido 317.5 ms, perilla 200 ms
+[OK ] Ataque FB (63 %)                               medido 12.25 ms, perilla 10.0 ms
+[OK ] Release FB (63 %)                              medido 307.3 ms, perilla 200 ms
+[OK ] Ataque FB (63 %)                               medido 44.38 ms, perilla 50.0 ms
+[OK ] Release FB (63 %)                              medido 307.0 ms, perilla 200 ms
+[OK ] Auto Release ignora la perilla                 diferencia -240 dB
+== Transparencia, latencia, mezcla, bypass ==
+[OK ] Neutral 1x: nulo contra entrada retrasada      residuo -240 dB, latencia 340
+[OK ] Neutral 1x: nulo                               residuo -240.0 dBFS, latencia 340 muestras
+[OK ] Latencia informada 1x = medida                 informada 340, medida 340
+[OK ] Neutral 2x: nulo                               residuo -133.0 dBFS, latencia 387 muestras
+[OK ] Latencia informada 2x = medida                 informada 387, medida 387
+[OK ] Neutral 4x: nulo                               residuo -135.7 dBFS, latencia 395 muestras
+[OK ] Latencia informada 4x = medida                 informada 395, medida 395
+[OK ] Neutral 8x: nulo                               residuo -138.4 dBFS, latencia 398 muestras
+[OK ] Latencia informada 8x = medida                 informada 398, medida 398
+[OK ] Neutral 16x: nulo                              residuo -139.5 dBFS, latencia 399 muestras
+[OK ] Latencia informada 16x = medida                informada 399, medida 399
+[OK ] Neutral 32x: nulo                              residuo -139.8 dBFS, latencia 399 muestras
+[OK ] Latencia informada 32x = medida                informada 399, medida 399
+[OK ] Neutral 64x: nulo                              residuo -139.9 dBFS, latencia 400 muestras
+[OK ] Latencia informada 64x = medida                informada 400, medida 400
+[OK ] Neutral 128x: nulo                             residuo -139.9 dBFS, latencia 400 muestras
+[OK ] Latencia informada 128x = medida               informada 400, medida 400
+[OK ] Neutral 264x: nulo                             residuo -137.8 dBFS, latencia 399 muestras
+[OK ] Latencia informada 264x = medida               informada 399, medida 399
+[OK ] Lookahead no cambia la latencia                340 / 340
+[OK ] Lookahead reduce el primer milisegundo         pico ON -14.1 dB, OFF -3.0 dB
+[OK ] Dry/Wet alineado (mix 50 %, 1:1)               residuo -141.7 dB a 4x
+[OK ] Dry/Wet alineado (mix 50 %, 1:1)               residuo -143.9 dB a 264x
+[OK ] Bypass = entrada retrasada exacta              residuo -240 dB
+[OK ] Sin clic al conmutar Bypass                    salto max 0.0654 (limite 0.12)
+[OK ] Sin clic al conmutar Lookahead                 salto max 0.0527 (limite 0.12)
+[OK ] Sin clic al conmutar Topology                  salto max 0.0674 (limite 0.12)
+[OK ] Sin clic al conmutar Mid/Side                  salto max 0.0733 (limite 0.12)
+[OK ] Sin clic al conmutar Stereo Mode               salto max 0.0527 (limite 0.12)
+[OK ] Sin clic al conmutar Pre Model                 salto max 0.0629 (limite 0.12)
+[OK ] Sin clic al conmutar Post Model                salto max 0.0527 (limite 0.12)
+[OK ] Sin clic al conmutar Drive Mode                salto max 0.0527 (limite 0.12)
+[OK ] Sin clic al conmutar Pre Saturation            salto max 0.0535 (limite 0.12)
+[OK ] Sin clic al conmutar Post Saturation           salto max 0.0527 (limite 0.12)
+[OK ] Sin clic al conmutar Auto Release              salto max 0.0527 (limite 0.12)
+[OK ] Sin clic al conmutar Makeup Mode               salto max 0.0527 (limite 0.12)
+[OK ] Sin clic al conmutar SC HPF 120 Hz             salto max 0.0527 (limite 0.12)
+[OK ] Sin clic al conmutar SC LPF 18 kHz             salto max 0.0527 (limite 0.12)
+[OK ] Sin clic al conmutar SC Listen                 salto max 0.0655 (limite 0.12)
+[OK ] Sin clic al conmutar Curve                     salto max 0.0527 (limite 0.12)
+[OK ] Sin clic al conmutar Knee                      salto max 0.0527 (limite 0.12)
+[OK ] Arranque suave tras cambiar oversampling       salto max 0.0654 (senoide 0.0656)
+== Saturacion ==
+[OK ] Tape drive 30 %: H2 > H3 (rel. fundamental)    H2 -28.3 dB, H3 -42.1 dB
+[OK ] Tape drive 100 %: H2 > H3 (rel. fundamental)   H2 -22.7 dB, H3 -23.6 dB
+[OK ] Tube drive 30 %: H2 > H3 (rel. fundamental)    H2 -23.1 dB, H3 -50.4 dB
+[OK ] Tube drive 100 %: H2 > H3 (rel. fundamental)   H2 -18.5 dB, H3 -28.9 dB
+[OK ] Pre y Post independientes (1:1: equivalentes)  diferencia -240.0 dB
+[OK ] Auto: sin GR no hay saturacion                 H2 -240 dBFS
+== Sidechain y estereo ==
+[OK ] Blend 100 % sin externo: no comprime           GR 0.000 dB
+[OK ] Blend 50 % sin externo: media señal           GR 4.50 dB, teorico 4.49
+[OK ] Sidechain externo en FF                        GR 9.02 dB, teorico 9
+[OK ] Sidechain externo en FB                        GR 9.01 dB, teorico 9
+[OK ] HPF 120 Hz actua en el detector                40 Hz: con 0.00 dB, sin 9.41 dB
+[OK ] Listen entrega la señal del detector          -10.00 dBFS (externo -10)
+[OK ] Stereo Link: misma GR                          9.02 / 9.02 dB
+[OK ] Dual Mono: GR independiente                    9.02 / 0.00 dB
+[OK ] Mid/Side: Side sin señal no comprime          M 9.02 / S 0.00 dB
+== Salida y robustez ==
+[OK ] Proteccion True Peak <= -1 dBTP (16x)          -1.100 dBTP a 997 Hz
+[OK ] Proteccion True Peak <= -1 dBTP (16x)          -1.100 dBTP a 11997 Hz
+[OK ] Proteccion True Peak <= -1 dBTP (16x)          -1.102 dBTP a 19000 Hz
+[OK ] Ruido caliente <= -1 dBTP                      -10.160 dBTP
+[OK ] Mismo resultado con bloques 64 y 517           diferencia -240 dB
+[OK ] 500 cambios aleatorios + NaN/Inf de entrada    salida finita
+[OK ] GR correcta segun sample rate                  9.02 dB a 44100 Hz
+[OK ] GR correcta segun sample rate                  9.02 dB a 96000 Hz
+[OK ] GR correcta segun sample rate                  9.02 dB a 192000 Hz
+== CPU (48 kHz, estereo, preset Vintage, % de un nucleo) ==
+   1x FF     3.4 %
+   1x FB     3.7 %
+   2x FF     4.4 %
+   2x FB     5.1 %
+   4x FF     6.1 %
+   4x FB     7.3 %
+   8x FF     9.1 %
+   8x FB    11.8 %
+  16x FF    15.3 %
+  16x FB    20.6 %
+  32x FF    27.7 %
+  32x FB    37.5 %
+  64x FF    50.9 %
+  64x FB    71.9 %
+ 128x FF   100.2 %
+ 128x FB   144.0 %
+ 264x FF   202.3 %
+ 264x FB   285.3 %
+
+96 correctas, 0 fallidas
