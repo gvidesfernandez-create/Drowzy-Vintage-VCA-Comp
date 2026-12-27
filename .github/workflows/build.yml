@@ -1,0 +1,27 @@
+
+name: Compilar VST3 para Windows
+
+on: [push, workflow_dispatch]
+
+jobs:
+  windows:
+    runs-on: windows-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Configurar
+        run: cmake -B build -A x64
+
+      - name: Compilar
+        run: cmake --build build --config Release --parallel
+
+      - name: Pruebas DSP
+        run: ctest --test-dir build -C Release --output-on-failure
+
+      - name: Guardar el VST3
+        uses: actions/upload-artifact@v4
+        with:
+          name: DrowzyVintageVCAComp-VST3
+          path: build/DrowzyVCAComp_artefacts/Release/VST3
+          if-no-files-found: error
